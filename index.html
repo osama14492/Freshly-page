@@ -111,7 +111,7 @@
 
         <!-- Primary Actions -->
         <div class="flex items-center gap-2.5">
-          <a href="https://osama14492.github.io/FRESHLY-MENU-/" target="_blank" rel="noopener noreferrer" class="menu-redirect-link inline-flex items-center gap-2 bg-leaf-500 hover:bg-leaf-400 text-obsidian-950 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold shadow-sm transition">
+          <a href="#menu-section" class="inline-flex items-center gap-2 bg-leaf-500 hover:bg-leaf-400 text-obsidian-950 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold shadow-sm transition">
             <i data-lucide="qr-code" class="w-4 h-4"></i>
             <span>تصفح المنيو</span>
           </a>
@@ -174,7 +174,7 @@
           </p>
 
           <div class="flex flex-wrap items-center gap-3 pt-2">
-            <a href="https://osama14492.github.io/FRESHLY-MENU-/" target="_blank" rel="noopener noreferrer" class="menu-redirect-link inline-flex items-center gap-2.5 bg-leaf-500 hover:bg-leaf-400 text-obsidian-950 font-extrabold px-6 py-3.5 rounded-xl shadow-lg shadow-leaf-500/20 transition">
+            <a href="#menu-section" class="inline-flex items-center gap-2.5 bg-leaf-500 hover:bg-leaf-400 text-obsidian-950 font-extrabold px-6 py-3.5 rounded-xl shadow-lg shadow-leaf-500/20 transition">
               <i data-lucide="external-link" class="w-5 h-5"></i>
               <span>الدخول إلى المنيو الرسمي</span>
             </a>
@@ -216,7 +216,7 @@
                   <p class="text-white font-bold text-sm sm:text-base">تحضير طازج يومياً • طلب سريع عبر المنيو الرقمي</p>
                 </div>
                 <span class="bg-leaf-500/20 border border-leaf-400/50 text-leaf-400 text-xs font-bold px-3 py-1 rounded-full shrink-0">
-                  العملة: EGP
+                  العملة: جنيه مصري
                 </span>
               </div>
             </div>
@@ -244,7 +244,7 @@
           </div>
           <h3 class="text-lg font-bold text-obsidian-900 mb-2">نشاط المشروبات والضيافة</h3>
           <p class="text-sm text-slate-600 leading-relaxed">
-            تجهيز وبيع العصائر الطبيعية، السموزي، الموهيتو، والمشروبات الباردة والساخنة بمكونات طازجة يومياً، بأسعار واضحة بالجنيه المصري (EGP).
+            تجهيز وبيع العصائر الطبيعية، السموزي، الموهيتو، والمشروبات الباردة والساخنة بمكونات طازجة يومياً، بأسعار واضحة بالجنيه المصري فقط.
           </p>
         </div>
 
@@ -271,119 +271,97 @@
     </div>
   </section>
 
-  <!-- Menu & QR Link Integration Section -->
+  <!-- Menu & Integrated Storefront Section -->
   <section id="menu-section" class="py-16 bg-slate-50 border-y border-slate-200">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="bg-white rounded-3xl border border-slate-200 shadow-lg overflow-hidden">
-        <div class="grid lg:grid-cols-12">
-          <div class="lg:col-span-7 p-6 sm:p-10 space-y-6">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+      <!-- Header & Search Bar -->
+      <div class="bg-white rounded-3xl border border-slate-200 shadow-lg p-6 sm:p-8 space-y-6">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="space-y-2">
             <div class="inline-flex items-center gap-2 bg-leaf-50 text-leaf-700 border border-leaf-200 px-3 py-1 rounded-full text-xs font-bold">
-              <i data-lucide="link" class="w-3.5 h-3.5"></i>
-              <span>ربط المنيو الرقمي القديم (QR Menu)</span>
+              <i data-lucide="utensils" class="w-3.5 h-3.5"></i>
+              <span>المنيو الرسمي الكامل (112 صنف) — الأسعار بالجنيه المصري فقط</span>
             </div>
-
             <h2 class="text-2xl sm:text-3xl font-extrabold text-obsidian-900">
               قائمة المشروبات والأسعار الرسمية
             </h2>
-
-            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
-              تبقى جميع المنتجات والأسعار والصور وقاعدة البيانات الحالية كما هي دون أي تعديل، ويرتبط زر المنيو مباشرة بالرابط القديم المعتمد لضمان استمرارية عمل رمز QR لدى العملاء.
+            <p class="text-slate-600 text-sm">
+              جميع الأصناف متاحة داخل هذه الصفحة مباشرةً دون التحويل لأي صفحة أخرى، ومسعّرة بالجنيه المصري فقط (ج.م).
             </p>
-
-            <!-- Categories Preview -->
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
-              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
-                <p class="text-xs font-bold text-obsidian-900">عصائر طبيعية</p>
-                <p class="text-[11px] text-leaf-600 font-semibold mt-0.5">طازجة 100%</p>
-              </div>
-              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
-                <p class="text-xs font-bold text-obsidian-900">سموزي وموهيتو</p>
-                <p class="text-[11px] text-citrus-500 font-semibold mt-0.5">نكهات استوائية</p>
-              </div>
-              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
-                <p class="text-xs font-bold text-obsidian-900">مشروبات مثلجة</p>
-                <p class="text-[11px] text-slate-500 mt-0.5">قهوة وماتشا</p>
-              </div>
-              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
-                <p class="text-xs font-bold text-obsidian-900">مشروبات ساخنة</p>
-                <p class="text-[11px] text-slate-500 mt-0.5">تحضير مختص</p>
-              </div>
-            </div>
-
-            <!-- Menu Link Action & Live URL Display -->
-            <div class="p-4 rounded-2xl bg-obsidian-900 text-white space-y-3 border border-gold-500/25">
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <span class="text-xs text-slate-300">الرابط المرتبط بزر المنيو:</span>
-                <span id="menuUrlStatusBadge" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-leaf-500/20 text-leaf-400 border border-leaf-400/40">
-                  مرتبط بالمنيو القديم
-                </span>
-              </div>
-              <div class="flex flex-col sm:flex-row gap-2.5">
-                <input
-                  id="menuUrlInput"
-                  type="url"
-                  dir="ltr"
-                  placeholder="https://osama14492.github.io/FRESHLY-MENU-/"
-                  class="flex-1 bg-obsidian-950 border border-obsidian-700 focus:border-leaf-400 rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-slate-400 outline-none font-latin"
-                />
-                <button id="saveMenuUrlBtn" type="button" class="bg-gold-500 hover:bg-gold-400 text-obsidian-950 font-bold px-4 py-2.5 rounded-xl text-sm transition shrink-0">
-                  حفظ وتفعيل الرابط
-                </button>
-              </div>
-              <p class="text-[11px] text-slate-300">
-                أدخل رابط المنيو القديم الخاص بتطبيق <span class="font-latin">FRESHLY</span> ليتم ربط جميع أزرار "تصفح المنيو" في هذه الصفحة به فوراً دون المساس بقاعدة البيانات أو Firebase.
-              </p>
-            </div>
-
-            <div class="flex flex-wrap items-center gap-3">
-              <a href="https://osama14492.github.io/FRESHLY-MENU-/" target="_blank" rel="noopener noreferrer" class="menu-redirect-link inline-flex items-center gap-2 bg-leaf-600 hover:bg-leaf-500 text-white font-bold px-6 py-3 rounded-xl shadow transition">
-                <i data-lucide="utensils" class="w-4 h-4"></i>
-                <span>فتح المنيو الكامل الآن</span>
-              </a>
-              <a href="https://wa.me/201119843222?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20FRESHLY%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%88%20%D9%88%D8%A7%D9%84%D8%B7%D9%84%D8%A8%D8%A7%D8%AA" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-slate-100 hover:bg-slate-200 text-obsidian-900 font-bold px-5 py-3 rounded-xl transition">
-                <i data-lucide="message-circle" class="w-4 h-4 text-leaf-600"></i>
-                <span>الطلب عبر واتساب</span>
-              </a>
-            </div>
           </div>
 
-          <!-- Payment Gateway Readiness Box -->
-          <div class="lg:col-span-5 obsidian-gradient text-white p-6 sm:p-10 flex flex-col justify-between border-t lg:border-t-0 lg:border-r border-gold-500/20">
-            <div class="space-y-5">
-              <div class="flex items-center justify-between">
-                <span class="text-xs font-bold uppercase tracking-wider text-gold-300">حالة بوابات الدفع</span>
-                <span class="text-xs bg-citrus-500/20 text-citrus-400 border border-citrus-400/40 px-2.5 py-1 rounded-full font-semibold">
-                  قيد الاعتماد
-                </span>
-              </div>
-              <h3 class="text-xl font-extrabold">وسائل الدفع المعتمدة</h3>
-              <p class="text-sm text-slate-300 leading-relaxed">
-                ندعم خيارات الدفع المرنة لعملائنا، مع الالتزام بعدم تفعيل الدفع الإلكتروني الفعلي إلا بعد إتمام المراجعة والموافقة الرسمية من بوابات الدفع.
-              </p>
+          <!-- Search Input -->
+          <div class="w-full md:w-80 relative">
+            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+            <input
+              id="menuSearchInput"
+              type="text"
+              placeholder="ابحث عن مشروب أو نكهة..."
+              class="w-full bg-slate-50 border border-slate-300 focus:border-leaf-500 focus:bg-white rounded-xl pr-10 pl-4 py-2.5 text-sm outline-none transition"
+            />
+          </div>
+        </div>
 
-              <div class="grid grid-cols-2 gap-3 pt-2">
-                <div class="p-3 rounded-xl bg-white/5 border border-white/10 flex items-center gap-2.5">
-                  <i data-lucide="credit-card" class="w-5 h-5 text-gold-300 shrink-0"></i>
-                  <span class="text-xs font-bold">Visa / Mastercard</span>
-                </div>
-                <div class="p-3 rounded-xl bg-white/5 border border-white/10 flex items-center gap-2.5">
-                  <i data-lucide="landmark" class="w-5 h-5 text-leaf-400 shrink-0"></i>
-                  <span class="text-xs font-bold">بطاقات ميزة (Meeza)</span>
-                </div>
-                <div class="p-3 rounded-xl bg-white/5 border border-white/10 flex items-center gap-2.5">
-                  <i data-lucide="smartphone" class="w-5 h-5 text-leaf-400 shrink-0"></i>
-                  <span class="text-xs font-bold">المحافظ الإلكترونية</span>
-                </div>
-                <div class="p-3 rounded-xl bg-white/5 border border-white/10 flex items-center gap-2.5">
-                  <i data-lucide="banknote" class="w-5 h-5 text-citrus-400 shrink-0"></i>
-                  <span class="text-xs font-bold">الدفع عند الاستلام</span>
-                </div>
-              </div>
+        <!-- 13 Category Filter Tabs -->
+        <div id="menuCategoryTabs" class="flex flex-wrap gap-2">
+          <!-- Populated by JS -->
+        </div>
+
+        <!-- Cart Summary Bar (visible when items added) -->
+        <div id="cartSummaryBar" class="hidden p-4 rounded-2xl obsidian-gradient text-white flex flex-wrap items-center justify-between gap-4 border border-gold-500/35">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-leaf-500/20 text-leaf-400 flex items-center justify-center">
+              <i data-lucide="shopping-bag" class="w-5 h-5"></i>
             </div>
+            <div>
+              <p class="text-sm font-bold">سلة الطلبات: <span id="cartCount" class="text-gold-300">0</span> أصناف</p>
+              <p class="text-xs text-slate-300">الإجمالي: <strong id="cartTotal" class="text-leaf-400 text-sm">0</strong> جنيه مصري</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-2">
+            <button id="clearCartBtn" type="button" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-bold transition">تفريغ</button>
+            <button id="checkoutWhatsappBtn" type="button" class="inline-flex items-center gap-2 bg-leaf-500 hover:bg-leaf-400 text-obsidian-950 font-extrabold px-5 py-2.5 rounded-xl text-xs sm:text-sm transition">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>إرسال الطلب عبر واتساب</span>
+            </button>
+          </div>
+        </div>
 
-            <div class="mt-8 pt-5 border-t border-white/15 text-xs text-slate-300 flex items-start gap-2.5">
-              <i data-lucide="shield-alert" class="w-4 h-4 text-gold-300 shrink-0 mt-0.5"></i>
-              <span>الشركاء المستهدفون للاعتماد: <strong class="text-white font-latin">Kashier</strong> و <strong class="text-white font-latin">Geidea</strong> — العملة المعتمدة: الجنيه المصري (<span class="font-latin">EGP</span>).</span>
+        <!-- On-Page Menu Items Grid -->
+        <div id="onPageMenuList" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- Payment Gateway Readiness Card -->
+      <div class="obsidian-gradient text-white rounded-3xl p-6 sm:p-8 border border-gold-500/25 shadow-lg">
+        <div class="grid lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-5 space-y-2">
+            <div class="flex items-center gap-2.5">
+              <span class="text-xs font-bold uppercase tracking-wider text-gold-300">حالة بوابات الدفع</span>
+              <span class="text-xs bg-citrus-500/20 text-citrus-400 border border-citrus-400/40 px-2.5 py-0.5 rounded-full font-semibold">قيد الاعتماد</span>
+            </div>
+            <h3 class="text-xl font-extrabold">وسائل الدفع المعتمدة</h3>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              الشركاء المستهدفون للاعتماد: <strong class="text-white font-latin">Kashier</strong> و <strong class="text-white font-latin">Geidea</strong> — العملة المعتمدة: الجنيه المصري فقط (ج.م). لا يُفعّل الدفع الإلكتروني الفعلي إلا بعد الموافقة الرسمية.
+            </p>
+          </div>
+          <div class="lg:col-span-7 grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <div class="p-3.5 rounded-xl bg-white/5 border border-white/10 flex items-center gap-2.5">
+              <i data-lucide="credit-card" class="w-5 h-5 text-gold-300 shrink-0"></i>
+              <span class="text-xs font-bold">Visa / Mastercard</span>
+            </div>
+            <div class="p-3.5 rounded-xl bg-white/5 border border-white/10 flex items-center gap-2.5">
+              <i data-lucide="landmark" class="w-5 h-5 text-leaf-400 shrink-0"></i>
+              <span class="text-xs font-bold">بطاقات ميزة (Meeza)</span>
+            </div>
+            <div class="p-3.5 rounded-xl bg-white/5 border border-white/10 flex items-center gap-2.5">
+              <i data-lucide="smartphone" class="w-5 h-5 text-leaf-400 shrink-0"></i>
+              <span class="text-xs font-bold">المحافظ الإلكترونية</span>
+            </div>
+            <div class="p-3.5 rounded-xl bg-white/5 border border-white/10 flex items-center gap-2.5">
+              <i data-lucide="banknote" class="w-5 h-5 text-citrus-400 shrink-0"></i>
+              <span class="text-xs font-bold">الدفع عند الاستلام</span>
             </div>
           </div>
         </div>
@@ -578,7 +556,7 @@
       <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
         <p>© <span class="font-latin">2026 FRESHLY DRINKS</span> — جميع الحقوق محفوظة.</p>
         <div class="flex items-center gap-2">
-          <span class="px-2 py-1 rounded bg-white/5 border border-white/10 font-latin">EGP</span>
+          <span class="px-2 py-1 rounded bg-white/5 border border-white/10">جنيه مصري (ج.م)</span>
           <span class="px-2 py-1 rounded bg-white/5 border border-white/10 font-latin">Kashier Ready</span>
           <span class="px-2 py-1 rounded bg-white/5 border border-white/10 font-latin">Geidea Ready</span>
         </div>
@@ -658,7 +636,7 @@
           sections: [
             {
               heading: '1. التعريف بالتاجر والعملة',
-              body: 'تُدار هذه الصفحة بواسطة نشاط FRESHLY (سجل تجاري رقم 17762 — شارع السوق الجديد بجوار صيدلية دكتورة ريما حمدي، منزل الاستاذ محمد هارون، تفتيش السرو، مركز فارسكور، دمياط). جميع الأسعار المعروضة في المنيو الرسمي مسعّرة بالجنيه المصري (EGP).'
+              body: 'تُدار هذه الصفحة بواسطة نشاط FRESHLY (سجل تجاري رقم 17762 — شارع السوق الجديد بجوار صيدلية دكتورة ريما حمدي، منزل الاستاذ محمد هارون، تفتيش السرو، مركز فارسكور، دمياط). جميع الأسعار المعروضة في المنيو الرسمي مسعّرة بالجنيه المصري فقط.'
             },
             {
               heading: '2. الطلبات وتأكيدها',
@@ -712,23 +690,42 @@
         { id: 1, title: 'إنشاء الصفحة التجارية المستقلة', done: true, note: 'مكتمل — هوية داكنة مستوحاة من اللوجو (أسود، أخضر، ذهبي، أبيض)' },
         { id: 2, title: 'إضافة بيانات الشركة والتواصل', done: true, note: 'مكتمل — العنوان، واتساب، مواعيد العمل، وسجل تجاري 17762' },
         { id: 3, title: 'إضافة السياسات القانونية', done: true, note: 'مكتمل — الخصوصية، الشروط، الاسترجاع، التوصيل' },
-        { id: 4, title: 'ربط زر المنيو بالرابط القديم', done: true, note: 'مرتبط بـ: https://osama14492.github.io/FRESHLY-MENU-/' },
+        { id: 4, title: 'ربط زر المنيو بالرابط القديم', done: true, note: 'مكتمل — المنيو مدمج داخل الصفحة بالأسعار بالجنيه المصري فقط' },
         { id: 5, title: 'مراجعة الصفحة لمتطلبات Kashier وGeidea', done: true, note: 'مكتمل — متوافق مع معايير المراجعة' },
         { id: 6, title: 'التقديم والحصول على موافقة التاجر', done: false, note: 'المرحلة التالية بعد رفع الصفحة' },
         { id: 7, title: 'ربط بوابة الدفع بتطبيق FRESHLY', done: false, note: 'يُفعّل بعد الموافقة الرسمية فقط' }
       ];
 
-      const DEFAULT_MENU_URL = 'https://osama14492.github.io/FRESHLY-MENU-/';
-      let savedMenuUrl = DEFAULT_MENU_URL;
-      try {
-        savedMenuUrl = localStorage.getItem('freshly_menu_url') || DEFAULT_MENU_URL;
-      } catch (e) {
-        savedMenuUrl = DEFAULT_MENU_URL;
-      }
+      const MENU_CATEGORIES = [
+        { id: 'all', label: 'الكل' },
+        { id: 'milkshake', label: 'ميلك شيك' },
+        { id: 'iced_coffee', label: 'آيس كوفي' },
+        { id: 'fresh_juice', label: 'عصائر فريش' },
+        { id: 'fruit_platters', label: 'أطباق فاكهة فريش' },
+        { id: 'matcha', label: 'الماتشا' },
+        { id: 'frappe', label: 'فرابيه' },
+        { id: 'iced_tea', label: 'آيس تي' },
+        { id: 'smoothie', label: 'سموزي' },
+        { id: 'mojito', label: 'موهيتو' },
+        { id: 'hot_drinks', label: 'مشروبات ساخنة' },
+        { id: 'soft_drinks', label: 'سوفت درينكس' },
+        { id: 'asian_drinks', label: 'مشروبات آسيوية' },
+        { id: 'energy_refresh', label: 'الطاقة والانتعاش' }
+      ];
+      const MENU_ITEMS = [{"id": "ms_mango", "cat": "milkshake", "price": 300, "name": "ميلك شيك : مانجو", "en": "Milkshake : Mango", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/ms_mango.webp"}, {"id": "ms_strawberry", "cat": "milkshake", "price": 300, "name": "ميلك شيك : فراولة", "en": "Milkshake : Strawberry", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/ms_strawberry.webp"}, {"id": "ms_chocolate", "cat": "milkshake", "price": 300, "name": "ميلك شيك : شيكولاتة", "en": "Milkshake : Chocolate", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/ms_chocolate.webp"}, {"id": "ms_caramel", "cat": "milkshake", "price": 300, "name": "ميلك شيك : كراميل", "en": "Milkshake : Caramel", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/ms_caramel.webp"}, {"id": "ms_oreo", "cat": "milkshake", "price": 300, "name": "ميلك شيك : اوريو", "en": "Milkshake : Oreo", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/ms_oreo.webp"}, {"id": "ms_passion", "cat": "milkshake", "price": 300, "name": "ميلك شيك : باشون فروت", "en": "Milkshake : Passion Fruit", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/ms_passion.webp"}, {"id": "ms_kiwi", "cat": "milkshake", "price": 300, "name": "ميلك شيك : كيوي", "en": "Milkshake : Kiwi", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/ms_kiwi.webp"}, {"id": "ms_pina", "cat": "milkshake", "price": 300, "name": "ميلك شيك : بينا كولادا", "en": "Milkshake : Pina Colada", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/ms_pina.webp"}, {"id": "ms_pineapple", "cat": "milkshake", "price": 300, "name": "ميلك شيك : أناناس", "en": "Milkshake : Pineapple", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/ms_pineapple.webp"}, {"id": "ms_blueberry", "cat": "milkshake", "price": 300, "name": "ميلك شيك : بلوبيري", "en": "Milkshake : Blueberry", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/ms_blueberry.webp"}, {"id": "ms_mixberry", "cat": "milkshake", "price": 300, "name": "ميلك شيك : ميكس بيري", "en": "Milkshake : Mix Berry", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/ms_mixberry.webp"}, {"id": "ms_pistachio", "cat": "milkshake", "price": 300, "name": "ميلك شيك : بستاشيو", "en": "Milkshake : Pistachio", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/ms_pistachio.webp"}, {"id": "ms_lotus", "cat": "milkshake", "price": 300, "name": "ميلك شيك : لوتس", "en": "Milkshake : Lotus", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/ms_lotus.webp"}, {"id": "ic_pistachio", "cat": "iced_coffee", "price": 300, "name": "آيس كوفي : بستاشيو", "en": "Iced Coffee : Pistachio", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/ic_pistachio.webp"}, {"id": "ic_caramel_hazelnut", "cat": "iced_coffee", "price": 300, "name": "آيس كوفي : كراميل بندق", "en": "Iced Coffee : Caramel Hazelnut", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/ic_caramel_hazelnut.webp"}, {"id": "ic_mocha", "cat": "iced_coffee", "price": 300, "name": "آيس كوفي : آيس موكا", "en": "Iced Coffee : Iced Mocha", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/ic_mocha.webp"}, {"id": "ic_hazelnut", "cat": "iced_coffee", "price": 300, "name": "آيس كوفي : بندق", "en": "Iced Coffee : Hazelnut", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/ic_hazelnut.webp"}, {"id": "ic_caramel", "cat": "iced_coffee", "price": 300, "name": "آيس كوفي : كراميل", "en": "Iced Coffee : Caramel", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/ic_caramel.webp"}, {"id": "ic_classic", "cat": "iced_coffee", "price": 300, "name": "آيس كوفي : كلاسيك", "en": "Iced Coffee : Classic", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/ic_classic.webp"}, {"id": "ic_latte", "cat": "iced_coffee", "price": 300, "name": "آيس كوفي : آيس لاتيه", "en": "Iced Coffee : Iced Latte", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/ic_latte.webp"}, {"id": "ic_chocolate", "cat": "iced_coffee", "price": 300, "name": "آيس كوفي : شيكولاتة", "en": "Iced Coffee : Chocolate", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/ic_chocolate.webp"}, {"id": "ic_spanish", "cat": "iced_coffee", "price": 300, "name": "آيس كوفي : آيس سبانيش لاتيه", "en": "Iced Coffee : Iced Spanish Latte", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/ic_spanish.webp"}, {"id": "fj_pomegranate", "cat": "fresh_juice", "price": 300, "name": "عصائر فريش : رمان", "en": "Fresh Juices : Pomegranate", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/fj_pomegranate.webp"}, {"id": "fj_apple", "cat": "fresh_juice", "price": 300, "name": "عصائر فريش : تفاح", "en": "Fresh Juices : Apple", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/fj_apple.webp"}, {"id": "fj_lemon_mint", "cat": "fresh_juice", "price": 300, "name": "عصائر فريش : ليمون نعناع", "en": "Fresh Juices : Lemon Mint", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/fj_lemon_mint.webp"}, {"id": "fj_strawberry", "cat": "fresh_juice", "price": 300, "name": "عصائر فريش : فراولة", "en": "Fresh Juices : Strawberry", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/fj_strawberry.webp"}, {"id": "fj_mango", "cat": "fresh_juice", "price": 300, "name": "عصائر فريش : مانجو", "en": "Fresh Juices : Mango", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/fj_mango.webp"}, {"id": "fj_banana_milk", "cat": "fresh_juice", "price": 300, "name": "عصائر فريش : موز باللبن", "en": "Fresh Juices : Banana with Milk", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/fj_banana_milk.webp"}, {"id": "fj_watermelon", "cat": "fresh_juice", "price": 300, "name": "عصائر فريش : بطيخ", "en": "Fresh Juices : Watermelon", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/fj_watermelon.webp"}, {"id": "fj_orange", "cat": "fresh_juice", "price": 300, "name": "عصائر فريش : برتقال", "en": "Fresh Juices : Orange", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/fj_orange.webp"}, {"id": "fj_cantaloupe", "cat": "fresh_juice", "price": 300, "name": "عصائر فريش : كانتلوب", "en": "Fresh Juices : Cantaloupe", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/fj_cantaloupe.webp"}, {"id": "fp_small", "cat": "fruit_platters", "price": 300, "name": "اطباق فاكهة فريش : طبق صغير", "en": "Fruit Platters : Small Plate", "img": ""}, {"id": "fp_medium", "cat": "fruit_platters", "price": 450, "name": "اطباق فاكهة فريش : طبق وسط", "en": "Fruit Platters : Medium Plate", "img": ""}, {"id": "fp_large", "cat": "fruit_platters", "price": 600, "name": "اطباق فاكهة فريش : طبق كبير", "en": "Fruit Platters : Large Plate", "img": ""}, {"id": "mc_blueberry", "cat": "matcha", "price": 300, "name": "الماتشا : بلوبيري", "en": "Matcha : Blueberry", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/mc_blueberry.webp"}, {"id": "mc_coconut", "cat": "matcha", "price": 300, "name": "الماتشا : جوز هند", "en": "Matcha : Coconut", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/mc_coconut.webp"}, {"id": "mc_mango", "cat": "matcha", "price": 300, "name": "الماتشا : مانجو", "en": "Matcha : Mango", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/mc_mango.webp"}, {"id": "mc_classic", "cat": "matcha", "price": 300, "name": "الماتشا : كلاسيك", "en": "Matcha : Classic", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/mc_classic.webp"}, {"id": "mc_strawberry", "cat": "matcha", "price": 300, "name": "الماتشا : فراولة", "en": "Matcha : Strawberry", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/mc_strawberry.webp"}, {"id": "mc_pistachio", "cat": "matcha", "price": 300, "name": "الماتشا : بستاشيو", "en": "Matcha : Pistachio", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/mc_pistachio.webp"}, {"id": "mc_caramel", "cat": "matcha", "price": 300, "name": "الماتشا : كراميل", "en": "Matcha : Caramel", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/mc_caramel.webp"}, {"id": "mc_vanilla", "cat": "matcha", "price": 300, "name": "الماتشا : فانيليا", "en": "Matcha : Vanilla", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/mc_vanilla.webp"}, {"id": "mc_espresso", "cat": "matcha", "price": 300, "name": "الماتشا : اسبريسو", "en": "Matcha : Espresso", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/mc_espresso.webp"}, {"id": "fr_caramel_cookies", "cat": "frappe", "price": 300, "name": "فرابيه : كراميل كوكيز", "en": "Frappe : Caramel Cookies", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/fr_caramel_cookies.webp"}, {"id": "fr_oreo", "cat": "frappe", "price": 300, "name": "فرابيه : اوريو", "en": "Frappe : Oreo", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/fr_oreo.webp"}, {"id": "fr_hazelnut", "cat": "frappe", "price": 300, "name": "فرابيه : بندق", "en": "Frappe : Hazelnut", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/fr_hazelnut.webp"}, {"id": "fr_lotus", "cat": "frappe", "price": 300, "name": "فرابيه : لوتس", "en": "Frappe : Lotus", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/fr_lotus.webp"}, {"id": "fr_classic", "cat": "frappe", "price": 300, "name": "فرابيه : كلاسيك", "en": "Frappe : Classic", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/fr_classic.webp"}, {"id": "fr_caramel", "cat": "frappe", "price": 300, "name": "فرابيه : كراميل", "en": "Frappe : Caramel", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/fr_caramel.webp"}, {"id": "fr_choc_hazelnut", "cat": "frappe", "price": 300, "name": "فرابيه : شيكولاتة بندق", "en": "Frappe : Chocolate Hazelnut", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/fr_choc_hazelnut.webp"}, {"id": "fr_chocolate", "cat": "frappe", "price": 300, "name": "فرابيه : شيكولاتة", "en": "Frappe : Chocolate", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/fr_chocolate.webp"}, {"id": "fr_pistachio", "cat": "frappe", "price": 300, "name": "فرابيه : بستاشيو", "en": "Frappe : Pistachio", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/fr_pistachio.webp"}, {"id": "it_peach", "cat": "iced_tea", "price": 300, "name": "آيس تي : خوخ", "en": "Iced Tea : Peach", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/it_peach.webp"}, {"id": "it_passion", "cat": "iced_tea", "price": 300, "name": "آيس تي : باشون فروت", "en": "Iced Tea : Passion Fruit", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/it_passion.webp"}, {"id": "it_orange", "cat": "iced_tea", "price": 300, "name": "آيس تي : برتقال", "en": "Iced Tea : Orange", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/it_orange.webp"}, {"id": "it_strawberry", "cat": "iced_tea", "price": 300, "name": "آيس تي : فراولة", "en": "Iced Tea : Strawberry", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/it_strawberry.webp"}, {"id": "it_blueberry", "cat": "iced_tea", "price": 300, "name": "آيس تي : بلوبيري", "en": "Iced Tea : Blueberry", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/it_blueberry.webp"}, {"id": "it_mango", "cat": "iced_tea", "price": 300, "name": "آيس تي : مانجو", "en": "Iced Tea : Mango", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/it_mango.webp"}, {"id": "it_classic", "cat": "iced_tea", "price": 300, "name": "آيس تي : كلاسيك", "en": "Iced Tea : Classic", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/it_classic.webp"}, {"id": "it_apple", "cat": "iced_tea", "price": 300, "name": "آيس تي : تفاح", "en": "Iced Tea : Apple", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/it_apple.webp"}, {"id": "it_lemon", "cat": "iced_tea", "price": 300, "name": "آيس تي : ليمون", "en": "Iced Tea : Lemon", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/it_lemon.webp"}, {"id": "sm_lemon_mint", "cat": "smoothie", "price": 300, "name": "سموزي : ليمون نعناع", "en": "Smoothie : Lemon Mint", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/sm_lemon_mint.webp"}, {"id": "sm_banana", "cat": "smoothie", "price": 300, "name": "سموزي : موز", "en": "Smoothie : Banana", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/sm_banana.webp"}, {"id": "sm_mango", "cat": "smoothie", "price": 300, "name": "سموزي : مانجو", "en": "Smoothie : Mango", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/sm_mango.webp"}, {"id": "sm_watermelon", "cat": "smoothie", "price": 300, "name": "سموزي : بطيخ", "en": "Smoothie : Watermelon", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/sm_watermelon.webp"}, {"id": "sm_cantaloupe", "cat": "smoothie", "price": 300, "name": "سموزي : كانتلوب", "en": "Smoothie : Cantaloupe", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/sm_cantaloupe.webp"}, {"id": "sm_passion", "cat": "smoothie", "price": 300, "name": "سموزي : باشون فروت", "en": "Smoothie : Passion Fruit", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/sm_passion.webp"}, {"id": "sm_strawberry", "cat": "smoothie", "price": 300, "name": "سموزي : فراولة", "en": "Smoothie : Strawberry", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/sm_strawberry.webp"}, {"id": "sm_blueberry", "cat": "smoothie", "price": 300, "name": "سموزي : بلوبيري", "en": "Smoothie : Blueberry", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/sm_blueberry.webp"}, {"id": "sm_peach", "cat": "smoothie", "price": 300, "name": "سموزي : خوخ", "en": "Smoothie : Peach", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/sm_peach.webp"}, {"id": "sm_pineapple", "cat": "smoothie", "price": 300, "name": "سموزي : أناناس", "en": "Smoothie : Pineapple", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/sm_pineapple.webp"}, {"id": "sm_kiwi_lemon_mint", "cat": "smoothie", "price": 300, "name": "سموزي : كيوي ليمون نعناع", "en": "Smoothie : Kiwi Lemon Mint", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/sm_kiwi_lemon_mint.webp"}, {"id": "sm_peach_orange", "cat": "smoothie", "price": 300, "name": "سموزي : خوخ برتقال", "en": "Smoothie : Peach Orange", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/sm_peach_orange.webp"}, {"id": "sm_mixberry", "cat": "smoothie", "price": 300, "name": "سموزي : ميكس بيري", "en": "Smoothie : Mixberry", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/sm_mixberry.webp"}, {"id": "sm_taste_of_love", "cat": "smoothie", "price": 300, "name": "سموزي : تيست اوف لوف", "en": "Smoothie : Taste Of Love", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/sm_taste_of_love.webp"}, {"id": "mj_classic", "cat": "mojito", "price": 300, "name": "موهيتو : كلاسيك", "en": "Mojito : Classic", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/mj_classic.webp"}, {"id": "mj_orange", "cat": "mojito", "price": 300, "name": "موهيتو : برتقال", "en": "Mojito : Orange", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/mj_orange.webp"}, {"id": "mj_mango", "cat": "mojito", "price": 300, "name": "موهيتو : مانجو", "en": "Mojito : Mango", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/mj_mango.webp"}, {"id": "mj_strawberry", "cat": "mojito", "price": 300, "name": "موهيتو : فراولة", "en": "Mojito : Strawberry", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/mj_strawberry.webp"}, {"id": "mj_peach", "cat": "mojito", "price": 300, "name": "موهيتو : خوخ", "en": "Mojito : Peach", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/mj_peach.webp"}, {"id": "mj_blueberry", "cat": "mojito", "price": 300, "name": "موهيتو : بلوبيري", "en": "Mojito : Blueberry", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/mj_blueberry.webp"}, {"id": "mj_pineapple", "cat": "mojito", "price": 300, "name": "موهيتو : أناناس", "en": "Mojito : Pineapple", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/mj_pineapple.webp"}, {"id": "mj_kiwi", "cat": "mojito", "price": 300, "name": "موهيتو : كيوي", "en": "Mojito : Kiwi", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/mj_kiwi.webp"}, {"id": "mj_blue_ocean", "cat": "mojito", "price": 300, "name": "موهيتو : بلو اوشن", "en": "Mojito : Blue Ocean", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/mj_blue_ocean.webp"}, {"id": "mj_red_bull", "cat": "mojito", "price": 300, "name": "موهيتو : ريد بول", "en": "Mojito : Red Bull", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/mj_red_bull.webp"}, {"id": "mj_red_sea", "cat": "mojito", "price": 300, "name": "موهيتو : ريد سي", "en": "Mojito : Red Sea Mojito", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/mj_red_sea.webp"}, {"id": "mj_winter_light", "cat": "mojito", "price": 300, "name": "موهيتو : وينتر لايت", "en": "Mojito : Winter light Mojito", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/mj_winter_light.webp"}, {"id": "hd_turkish", "cat": "hot_drinks", "price": 200, "name": "مشروبات ساخنة : قهوة تركي", "en": "Hot Drinks : Turkish Coffee", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/hd_turkish.webp"}, {"id": "hd_french", "cat": "hot_drinks", "price": 300, "name": "مشروبات ساخنة : قهوة فرنساوي", "en": "Hot Drinks : French Coffee", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/hd_french.webp"}, {"id": "hd_spanish_latte", "cat": "hot_drinks", "price": 300, "name": "مشروبات ساخنة : سبانيش لاتيه", "en": "Hot Drinks : Spanish Latte", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/hd_spanish_latte.webp"}, {"id": "hd_pistachio_latte", "cat": "hot_drinks", "price": 300, "name": "مشروبات ساخنة : بستاشيو لاتيه", "en": "Hot Drinks : Pistachio Latte", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/hd_pistachio_latte.webp"}, {"id": "hd_double_macchiato", "cat": "hot_drinks", "price": 300, "name": "مشروبات ساخنة : دبل ميكاتو", "en": "Hot Drinks : Double Macchiato", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/hd_double_macchiato.webp"}, {"id": "hd_latte", "cat": "hot_drinks", "price": 300, "name": "مشروبات ساخنة : لاتيه", "en": "Hot Drinks : Caffè Latte", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/hd_latte.webp"}, {"id": "hd_cappuccino", "cat": "hot_drinks", "price": 300, "name": "مشروبات ساخنة : كابتشينو", "en": "Hot Drinks : Cappuccino", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/hd_cappuccino.webp"}, {"id": "hd_american", "cat": "hot_drinks", "price": 300, "name": "مشروبات ساخنة : امريكان كوفي", "en": "Hot Drinks : American Coffee", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/hd_american.webp"}, {"id": "hd_caramel_latte", "cat": "hot_drinks", "price": 300, "name": "مشروبات ساخنة : لاتيه كراميل", "en": "Hot Drinks : Caramel Latte", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/hd_caramel_latte.webp"}, {"id": "hd_hot_matcha", "cat": "hot_drinks", "price": 300, "name": "مشروبات ساخنة : هوت ماتشا", "en": "Hot Drinks : Hot Matcha", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/hd_hot_matcha.webp"}, {"id": "hd_hot_chocolate", "cat": "hot_drinks", "price": 300, "name": "مشروبات ساخنة : شوكولاتة ساخنة", "en": "Hot Drinks : Hot Chocolate", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/hd_hot_chocolate.webp"}, {"id": "sd_nescafe_can", "cat": "soft_drinks", "price": 300, "name": "سوفت درينكس : كانز نسكافيه", "en": "Soft Drinks : Nescafe Can", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/sd_nescafe_can.webp"}, {"id": "sd_lipton_can", "cat": "soft_drinks", "price": 300, "name": "سوفت درينكس : كانز ليبتون آيس تي", "en": "Soft Drinks : Lipton Iced Tea Can", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/sd_lipton_can.webp"}, {"id": "sd_redbull_can", "cat": "soft_drinks", "price": 300, "name": "سوفت درينكس : كانز ريد بول", "en": "Soft Drinks : Red Bull Can", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/sd_redbull_can.webp"}, {"id": "sd_coke_triple", "cat": "soft_drinks", "price": 300, "name": "سوفت درينكس : كوكاكولا تريبل زيرو", "en": "Soft Drinks : Coca-Cola Triple Zero", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/sd_coke_triple.webp"}, {"id": "sd_coke_coffee", "cat": "soft_drinks", "price": 300, "name": "سوفت درينكس : كوكاكولا كوفي", "en": "Soft Drinks : Coca-Cola Coffee", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/sd_coke_coffee.webp"}, {"id": "sd_pepsi_zero", "cat": "soft_drinks", "price": 300, "name": "سوفت درينكس : بيبسي زيرو", "en": "Soft Drinks : Pepsi Zero", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/sd_pepsi_zero.webp"}, {"id": "sd_pringles", "cat": "soft_drinks", "price": 300, "name": "سوفت درينكس : برنجلز", "en": "Soft Drinks : Pringles", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/sd_pringles.webp"}, {"id": "ad_brown_sugar", "cat": "asian_drinks", "price": 300, "name": "مشروبات آسيوية : براون شوجر", "en": "Asian Drinks : Brown Sugar Milk Tea", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/ad_brown_sugar.webp"}, {"id": "ad_milk_tea", "cat": "asian_drinks", "price": 300, "name": "مشروبات آسيوية : ميلك تي", "en": "Asian Drinks : Milk Tea", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/ad_milk_tea.webp"}, {"id": "ad_tiger_milk_tea", "cat": "asian_drinks", "price": 300, "name": "مشروبات آسيوية : تايجر ميلك تي", "en": "Asian Drinks : Tiger Milk Tea", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/ad_tiger_milk_tea.webp"}, {"id": "ad_taro_milk_tea", "cat": "asian_drinks", "price": 300, "name": "مشروبات آسيوية : تارو ميلك تي", "en": "Asian Drinks : Taro Milk Tea", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/ad_taro_milk_tea.webp"}, {"id": "en_mix_mango", "cat": "energy_refresh", "price": 300, "name": "الطاقة والانتعاش : انرجي ميكس مانجو", "en": "Energy & Refreshment : Energy Mix Mango", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/en_mix_mango.webp"}, {"id": "en_mix_hazelnut", "cat": "energy_refresh", "price": 300, "name": "الطاقة والانتعاش : انرجي ميكس بندق", "en": "Energy & Refreshment : Energy Mix Hazelnut", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/en_mix_hazelnut.webp"}, {"id": "en_mix_classic", "cat": "energy_refresh", "price": 300, "name": "الطاقة والانتعاش : انرجي ميكس كلاسيك", "en": "Energy & Refreshment : Energy Mix Classic", "img": "https://osama14492.github.io/FRESHLY-MENU-/images/en_mix_classic.webp"}];
 
-      const menuUrlInput = document.getElementById('menuUrlInput');
-      const menuUrlStatusBadge = document.getElementById('menuUrlStatusBadge');
-      const saveMenuUrlBtn = document.getElementById('saveMenuUrlBtn');
+      let activeCategory = 'all';
+      let searchQuery = '';
+      let cart = {};
+
+      const menuCategoryTabs = document.getElementById('menuCategoryTabs');
+      const onPageMenuList = document.getElementById('onPageMenuList');
+      const menuSearchInput = document.getElementById('menuSearchInput');
+      const cartSummaryBar = document.getElementById('cartSummaryBar');
+      const cartCountEl = document.getElementById('cartCount');
+      const cartTotalEl = document.getElementById('cartTotal');
+      const clearCartBtn = document.getElementById('clearCartBtn');
+      const checkoutWhatsappBtn = document.getElementById('checkoutWhatsappBtn');
       const policyContent = document.getElementById('policyContent');
       const policyTabs = document.querySelectorAll('.policy-tab');
       const complianceDrawer = document.getElementById('complianceDrawer');
@@ -750,18 +747,121 @@
         }, 3500);
       }
 
-      function updateMenuUi() {
-        const activeUrl = savedMenuUrl || DEFAULT_MENU_URL;
-        menuUrlInput.value = activeUrl;
-        menuUrlStatusBadge.textContent = 'مرتبط بالمنيو القديم';
-        menuUrlStatusBadge.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-leaf-500/20 text-leaf-400 border border-leaf-400/40';
-        EXECUTION_STEPS[3].done = true;
-        EXECUTION_STEPS[3].note = 'مرتبط بـ: ' + activeUrl;
-        document.querySelectorAll('.menu-redirect-link').forEach(function (link) {
-          link.setAttribute('href', activeUrl);
+      function renderCategoryTabs() {
+        menuCategoryTabs.innerHTML = MENU_CATEGORIES.map(function (cat) {
+          const isActive = cat.id === activeCategory;
+          const cls = isActive
+            ? 'bg-obsidian-900 text-gold-300 border-obsidian-900 shadow-sm'
+            : 'bg-slate-100 text-obsidian-800 border-slate-200 hover:bg-slate-200';
+          return '<button type="button" data-cat="' + cat.id + '" class="menu-cat-btn px-3.5 py-2 rounded-xl text-xs font-bold border transition ' + cls + '">' + cat.label + '</button>';
+        }).join('');
+
+        menuCategoryTabs.querySelectorAll('.menu-cat-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            activeCategory = btn.dataset.cat;
+            renderCategoryTabs();
+            renderOnPageMenu();
+          });
+        });
+      }
+
+      function updateCartBar() {
+        let totalCount = 0;
+        let totalPrice = 0;
+        Object.keys(cart).forEach(function (id) {
+          const qty = cart[id];
+          const item = MENU_ITEMS.find(function (x) { return x.id === id; });
+          if (item && qty > 0) {
+            totalCount += qty;
+            totalPrice += item.price * qty;
+          }
+        });
+        if (totalCount > 0) {
+          cartSummaryBar.classList.remove('hidden');
+          cartCountEl.textContent = totalCount;
+          cartTotalEl.textContent = totalPrice;
+        } else {
+          cartSummaryBar.classList.add('hidden');
+        }
+      }
+
+      function renderOnPageMenu() {
+        const q = searchQuery.trim().toLowerCase();
+        const filtered = MENU_ITEMS.filter(function (item) {
+          const catOk = activeCategory === 'all' || item.cat === activeCategory;
+          const qOk = !q || item.name.toLowerCase().includes(q) || item.en.toLowerCase().includes(q);
+          return catOk && qOk;
+        });
+
+        if (filtered.length === 0) {
+          onPageMenuList.innerHTML = '<div class="col-span-full text-center py-10 text-slate-500 text-sm">لا توجد أصناف مطابقة للبحث الحالي.</div>';
+          return;
+        }
+
+        onPageMenuList.innerHTML = filtered.map(function (item) {
+          const qty = cart[item.id] || 0;
+          const imgHtml = item.img
+            ? '<img src="' + item.img + '" alt="' + item.name + '" loading="lazy" onerror="this.style.display=\'none\'" class="w-16 h-16 rounded-xl object-cover bg-obsidian-900 shrink-0 border border-slate-200" />'
+            : '<div class="w-16 h-16 rounded-xl obsidian-gradient text-gold-300 flex items-center justify-center shrink-0 font-bold text-xs">FRESHLY</div>';
+          const btnText = qty > 0 ? 'في السلة (' + qty + ')' : '+ أضف للطلب';
+          const btnCls = qty > 0
+            ? 'bg-leaf-600 text-white hover:bg-leaf-500'
+            : 'bg-obsidian-900 text-gold-300 hover:bg-obsidian-800';
+
+          return '<div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 hover:border-leaf-400 transition flex items-center gap-3">' +
+            imgHtml +
+            '<div class="flex-1 min-w-0">' +
+              '<h3 class="font-bold text-xs sm:text-sm text-obsidian-900 leading-snug">' + item.name + '</h3>' +
+              '<div class="flex items-center justify-between gap-2 mt-2">' +
+                '<span class="text-sm font-extrabold text-leaf-700">' + item.price + ' ج.م</span>' +
+                '<button type="button" data-add-id="' + item.id + '" class="add-cart-btn px-2.5 py-1.5 rounded-lg text-[11px] font-bold transition ' + btnCls + '">' + btnText + '</button>' +
+              '</div>' +
+            '</div>' +
+          '</div>';
+        }).join('');
+
+        onPageMenuList.querySelectorAll('.add-cart-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const id = btn.dataset.addId;
+            cart[id] = (cart[id] || 0) + 1;
+            updateCartBar();
+            renderOnPageMenu();
+            showToast('تمت إضافة الصنف إلى السلة');
+          });
         });
         renderExecutionSteps();
       }
+
+      menuSearchInput.addEventListener('input', function () {
+        searchQuery = menuSearchInput.value;
+        renderOnPageMenu();
+      });
+
+      clearCartBtn.addEventListener('click', function () {
+        cart = {};
+        updateCartBar();
+        renderOnPageMenu();
+        showToast('تم تفريغ سلة الطلبات');
+      });
+
+      checkoutWhatsappBtn.addEventListener('click', function () {
+        const lines = [];
+        let total = 0;
+        Object.keys(cart).forEach(function (id) {
+          const qty = cart[id];
+          const item = MENU_ITEMS.find(function (x) { return x.id === id; });
+          if (item && qty > 0) {
+            const sub = item.price * qty;
+            total += sub;
+            lines.push('- ' + item.name + ' × ' + qty + ' = ' + sub + ' ج.م');
+          }
+        });
+        if (lines.length === 0) return;
+        const msg = 'مرحباً FRESHLY، أرغب في طلب الأصناف التالية:\n' + lines.join('\n') + '\nالإجمالي: ' + total + ' جنيه مصري';
+        window.open('https://wa.me/201119843222?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
+      });
+
+      renderCategoryTabs();
 
       function renderPolicy(key) {
         const policy = POLICIES[key] || POLICIES.privacy;
@@ -801,20 +901,6 @@
             '</div>';
         }).join('');
       }
-
-      saveMenuUrlBtn.addEventListener('click', function () {
-        const val = menuUrlInput.value.trim();
-        if (!val || !/^https?:\/\//i.test(val)) {
-          showToast('يرجى إدخال رابط صحيح يبدأ بـ https://');
-          return;
-        }
-        savedMenuUrl = val;
-        try {
-          localStorage.setItem('freshly_menu_url', val);
-        } catch (e) {}
-        updateMenuUi();
-        showToast('تم حفظ وربط زر المنيو بالرابط بنجاح');
-      });
 
       policyTabs.forEach(function (tab) {
         tab.addEventListener('click', function () {
@@ -868,7 +954,7 @@
       });
 
       renderPolicy('privacy');
-      updateMenuUi();
+      renderOnPageMenu();
       if (window.lucide) {
         window.lucide.createIcons();
       }
