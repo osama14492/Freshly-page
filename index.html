@@ -105,6 +105,7 @@
         <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-slate-200">
           <a href="#about" class="hover:text-leaf-400 transition">من نحن</a>
           <a href="#menu-section" class="hover:text-leaf-400 transition">المنيو والمنتجات</a>
+          <a href="#checkout-section" class="hover:text-leaf-400 transition">صفحة الدفع</a>
           <a href="#policies" class="hover:text-leaf-400 transition">السياسات القانونية</a>
           <a href="#contact" class="hover:text-leaf-400 transition">بيانات التواصل</a>
         </nav>
@@ -129,6 +130,7 @@
       <div id="mobileNav" class="hidden md:hidden pb-4 pt-2 border-t border-white/10 space-y-2 text-sm font-semibold text-slate-200">
         <a href="#about" class="mobile-nav-link block px-3 py-2 rounded-lg hover:bg-obsidian-800 hover:text-leaf-400">من نحن</a>
         <a href="#menu-section" class="mobile-nav-link block px-3 py-2 rounded-lg hover:bg-obsidian-800 hover:text-leaf-400">المنيو والمنتجات</a>
+        <a href="#checkout-section" class="mobile-nav-link block px-3 py-2 rounded-lg hover:bg-obsidian-800 hover:text-leaf-400">صفحة الدفع (Checkout)</a>
         <a href="#policies" class="mobile-nav-link block px-3 py-2 rounded-lg hover:bg-obsidian-800 hover:text-leaf-400">السياسات القانونية</a>
         <a href="#contact" class="mobile-nav-link block px-3 py-2 rounded-lg hover:bg-obsidian-800 hover:text-leaf-400">بيانات التواصل</a>
         <a href="https://wa.me/201119843222" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 px-3 py-2 rounded-lg bg-obsidian-800 text-gold-300 border border-gold-500/30">
@@ -318,11 +320,15 @@
               <p class="text-xs text-slate-300">الإجمالي: <strong id="cartTotal" class="text-leaf-400 text-sm">0</strong> جنيه مصري</p>
             </div>
           </div>
-          <div class="flex items-center gap-2">
+          <div class="flex flex-wrap items-center gap-2">
             <button id="clearCartBtn" type="button" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-bold transition">تفريغ</button>
-            <button id="checkoutWhatsappBtn" type="button" class="inline-flex items-center gap-2 bg-leaf-500 hover:bg-leaf-400 text-obsidian-950 font-extrabold px-5 py-2.5 rounded-xl text-xs sm:text-sm transition">
+            <button id="goToCheckoutBtn" type="button" class="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-obsidian-950 font-extrabold px-5 py-2.5 rounded-xl text-xs sm:text-sm transition">
+              <i data-lucide="credit-card" class="w-4 h-4"></i>
+              <span>إتمام الطلب والدفع</span>
+            </button>
+            <button id="checkoutWhatsappBtn" type="button" class="inline-flex items-center gap-2 bg-leaf-500 hover:bg-leaf-400 text-obsidian-950 font-extrabold px-4 py-2.5 rounded-xl text-xs sm:text-sm transition">
               <i data-lucide="message-circle" class="w-4 h-4"></i>
-              <span>إرسال الطلب عبر واتساب</span>
+              <span>واتساب سريع</span>
             </button>
           </div>
         </div>
@@ -365,6 +371,227 @@
             </div>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Online Checkout Page Section (Kashier & Geidea Compliant) -->
+  <section id="checkout-section" class="py-16 bg-slate-100/80 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+      <!-- Section Heading -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div class="space-y-2">
+          <div class="inline-flex items-center gap-2 bg-obsidian-900 text-gold-300 border border-gold-500/35 px-3.5 py-1 rounded-full text-xs font-bold">
+            <i data-lucide="shield-check" class="w-3.5 h-3.5 text-leaf-400"></i>
+            <span>صفحة إتمام الطلب والدفع الآمن (Checkout)</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-obsidian-900">
+            إتمام الطلب واختيار وسيلة الدفع
+          </h2>
+          <p class="text-slate-600 text-sm max-w-2xl">
+            راجع أصناف طلبك بالجنيه المصري فقط (ج.م)، وأدخل بيانات الاستلام أو التوصيل. الدفع الإلكتروني بالبطاقات والمحافظ قيد التفعيل الرسمي عبر <strong class="font-latin text-obsidian-900">Kashier</strong> أو <strong class="font-latin text-obsidian-900">Geidea</strong>.
+          </p>
+        </div>
+        <div class="inline-flex items-center gap-2 bg-amber-50 border border-amber-200 text-amber-800 px-3.5 py-2 rounded-xl text-xs font-bold shrink-0">
+          <i data-lucide="clock" class="w-4 h-4 text-citrus-500"></i>
+          <span>وضع المراجعة: الدفع الحقيقي غير مفعّل بعد</span>
+        </div>
+      </div>
+
+      <!-- Checkout Grid -->
+      <div class="grid lg:grid-cols-12 gap-6 items-start">
+        <!-- Form & Payment Methods (7 cols) -->
+        <div class="lg:col-span-7 bg-white rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-8 space-y-6">
+          <form id="checkoutForm" class="space-y-6">
+            <!-- Step 1: Customer Info -->
+            <div class="space-y-4">
+              <div class="flex items-center gap-2.5 pb-2 border-b border-slate-100">
+                <span class="w-7 h-7 rounded-lg bg-obsidian-900 text-gold-300 text-xs font-extrabold flex items-center justify-center">1</span>
+                <h3 class="text-base font-extrabold text-obsidian-900">بيانات العميل</h3>
+              </div>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="coName" class="block text-xs font-bold text-obsidian-800 mb-1.5">الاسم الكامل <span class="text-red-500">*</span></label>
+                  <input id="coName" type="text" required placeholder="مثال: أحمد محمد" class="w-full rounded-xl border border-slate-300 focus:border-leaf-500 focus:ring-2 focus:ring-leaf-500/20 px-3.5 py-2.5 text-sm outline-none" />
+                </div>
+                <div>
+                  <label for="coPhone" class="block text-xs font-bold text-obsidian-800 mb-1.5">رقم الهاتف / واتساب <span class="text-red-500">*</span></label>
+                  <input id="coPhone" type="tel" required dir="ltr" placeholder="+20 1X XXXX XXXX" class="w-full rounded-xl border border-slate-300 focus:border-leaf-500 focus:ring-2 focus:ring-leaf-500/20 px-3.5 py-2.5 text-sm outline-none font-latin" />
+                </div>
+              </div>
+              <div>
+                <label for="coEmail" class="block text-xs font-bold text-obsidian-800 mb-1.5">البريد الإلكتروني (اختياري لإيصال الدفع)</label>
+                <input id="coEmail" type="email" dir="ltr" placeholder="name@example.com" class="w-full rounded-xl border border-slate-300 focus:border-leaf-500 focus:ring-2 focus:ring-leaf-500/20 px-3.5 py-2.5 text-sm outline-none font-latin" />
+              </div>
+            </div>
+
+            <!-- Step 2: Fulfillment Type -->
+            <div class="space-y-4">
+              <div class="flex items-center gap-2.5 pb-2 border-b border-slate-100">
+                <span class="w-7 h-7 rounded-lg bg-obsidian-900 text-gold-300 text-xs font-extrabold flex items-center justify-center">2</span>
+                <h3 class="text-base font-extrabold text-obsidian-900">طريقة الاستلام</h3>
+              </div>
+              <div class="grid sm:grid-cols-2 gap-3">
+                <label class="co-fulfill-card flex items-start gap-3 p-3.5 rounded-2xl border-2 border-leaf-500 bg-leaf-50/60 cursor-pointer transition">
+                  <input type="radio" name="fulfillment" value="pickup" checked class="mt-1 accent-leaf-600" />
+                  <div>
+                    <p class="text-sm font-bold text-obsidian-900">استلام من الفرع</p>
+                    <p class="text-[11px] text-slate-600 mt-0.5">بدون رسوم توصيل — تفتيش السرو، فارسكور</p>
+                  </div>
+                </label>
+                <label class="co-fulfill-card flex items-start gap-3 p-3.5 rounded-2xl border-2 border-slate-200 bg-slate-50 cursor-pointer hover:border-slate-300 transition">
+                  <input type="radio" name="fulfillment" value="delivery" class="mt-1 accent-leaf-600" />
+                  <div>
+                    <p class="text-sm font-bold text-obsidian-900">توصيل للمنزل</p>
+                    <p class="text-[11px] text-slate-600 mt-0.5">الرسوم تُوضح وتُؤكد قبل التسليم</p>
+                  </div>
+                </label>
+              </div>
+              <div id="coAddressWrap" class="hidden">
+                <label for="coAddress" class="block text-xs font-bold text-obsidian-800 mb-1.5">عنوان التوصيل بالتفصيل <span class="text-red-500">*</span></label>
+                <input id="coAddress" type="text" placeholder="الشارع، رقم المنزل أو علامة مميزة، المنطقة" class="w-full rounded-xl border border-slate-300 focus:border-leaf-500 focus:ring-2 focus:ring-leaf-500/20 px-3.5 py-2.5 text-sm outline-none" />
+              </div>
+              <div>
+                <label for="coNotes" class="block text-xs font-bold text-obsidian-800 mb-1.5">ملاحظات على الطلب (اختياري)</label>
+                <textarea id="coNotes" rows="2" placeholder="مثلاً: بدون سكر، ثلج زيادة..." class="w-full rounded-xl border border-slate-300 focus:border-leaf-500 focus:ring-2 focus:ring-leaf-500/20 px-3.5 py-2 text-sm outline-none"></textarea>
+              </div>
+            </div>
+
+            <!-- Step 3: Payment Method -->
+            <div class="space-y-4">
+              <div class="flex items-center gap-2.5 pb-2 border-b border-slate-100">
+                <span class="w-7 h-7 rounded-lg bg-obsidian-900 text-gold-300 text-xs font-extrabold flex items-center justify-center">3</span>
+                <h3 class="text-base font-extrabold text-obsidian-900">وسيلة الدفع</h3>
+              </div>
+
+              <div class="space-y-2.5">
+                <label class="co-pay-card flex items-start justify-between gap-3 p-4 rounded-2xl border-2 border-leaf-500 bg-leaf-50/50 cursor-pointer transition">
+                  <div class="flex items-start gap-3">
+                    <input type="radio" name="paymentMethod" value="card" checked class="mt-1 accent-leaf-600" />
+                    <div>
+                      <p class="text-sm font-bold text-obsidian-900">بطاقة بنكية (Visa / Mastercard / Meeza)</p>
+                      <p class="text-[11px] text-slate-600 mt-0.5">دفع إلكتروني آمن عبر صفحة الدفع المستضافة لبوابة Kashier أو Geidea</p>
+                    </div>
+                  </div>
+                  <span class="text-[10px] font-bold bg-amber-100 text-amber-800 border border-amber-200 px-2 py-0.5 rounded-full shrink-0">قيد التفعيل</span>
+                </label>
+
+                <label class="co-pay-card flex items-start justify-between gap-3 p-4 rounded-2xl border-2 border-slate-200 bg-slate-50 cursor-pointer hover:border-slate-300 transition">
+                  <div class="flex items-start gap-3">
+                    <input type="radio" name="paymentMethod" value="wallet" class="mt-1 accent-leaf-600" />
+                    <div>
+                      <p class="text-sm font-bold text-obsidian-900">المحافظ الإلكترونية</p>
+                      <p class="text-[11px] text-slate-600 mt-0.5">فودافون كاش، أورانج كاش، اتصالات كاش، WE Pay</p>
+                    </div>
+                  </div>
+                  <span class="text-[10px] font-bold bg-amber-100 text-amber-800 border border-amber-200 px-2 py-0.5 rounded-full shrink-0">قيد التفعيل</span>
+                </label>
+
+                <label class="co-pay-card flex items-start justify-between gap-3 p-4 rounded-2xl border-2 border-slate-200 bg-slate-50 cursor-pointer hover:border-slate-300 transition">
+                  <div class="flex items-start gap-3">
+                    <input type="radio" name="paymentMethod" value="cod" class="mt-1 accent-leaf-600" />
+                    <div>
+                      <p class="text-sm font-bold text-obsidian-900">الدفع عند الاستلام (نقداً)</p>
+                      <p class="text-[11px] text-slate-600 mt-0.5">ادفع قيمة الطلب نقداً بالجنيه المصري عند الاستلام من الفرع أو المندوب</p>
+                    </div>
+                  </div>
+                  <span class="text-[10px] font-bold bg-leaf-100 text-leaf-700 border border-leaf-200 px-2 py-0.5 rounded-full shrink-0">متاح حالياً</span>
+                </label>
+              </div>
+
+              <!-- PCI-DSS Hosted Gateway Compliance Box -->
+              <div id="coGatewayInfo" class="p-4 rounded-2xl obsidian-gradient text-white border border-gold-500/30 space-y-2">
+                <div class="flex items-center justify-between gap-2 flex-wrap">
+                  <div class="flex items-center gap-2 text-xs font-bold text-gold-300">
+                    <i data-lucide="lock" class="w-4 h-4 text-leaf-400"></i>
+                    <span>حماية بيانات البطاقة (معيار PCI-DSS)</span>
+                  </div>
+                  <span class="text-[10px] font-latin font-bold bg-white/10 text-slate-200 px-2.5 py-0.5 rounded-full">Kashier / Geidea Ready</span>
+                </div>
+                <p class="text-xs text-slate-300 leading-relaxed">
+                  لا نقوم بطلب أو تخزين أرقام البطاقات البنكية أو رمز الأمان (CVV) داخل هذه الصفحة. بعد الحصول على موافقة التاجر، سيتم تحويلك تلقائياً إلى صفحة الدفع المشفّرة الخاصة ببوابة الدفع المرخصة لإتمام العملية بأمان.
+                </p>
+              </div>
+            </div>
+
+            <!-- Mandatory Policies Checkbox -->
+            <label class="flex items-start gap-2.5 text-xs text-slate-700 bg-slate-50 p-3.5 rounded-xl border border-slate-200 cursor-pointer">
+              <input id="coAgreeTerms" type="checkbox" required class="mt-0.5 accent-leaf-600" />
+              <span>
+                أوافق على
+                <button type="button" data-open-policy="terms" class="footer-policy-btn text-leaf-700 font-bold hover:underline">الشروط والأحكام</button>،
+                <button type="button" data-open-policy="privacy" class="footer-policy-btn text-leaf-700 font-bold hover:underline">سياسة الخصوصية</button>،
+                و<button type="button" data-open-policy="refund" class="footer-policy-btn text-leaf-700 font-bold hover:underline">سياسة الاسترجاع والإلغاء</button>
+                الخاصة بـ <strong class="font-latin">FRESHLY</strong>.
+              </span>
+            </label>
+
+            <!-- Submit Button -->
+            <button id="coSubmitBtn" type="submit" class="w-full inline-flex items-center justify-center gap-2 bg-leaf-600 hover:bg-leaf-500 text-white font-extrabold py-3.5 px-6 rounded-2xl text-sm sm:text-base shadow-lg shadow-leaf-600/20 transition">
+              <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+              <span id="coSubmitBtnText">متابعة إلى الدفع الإلكتروني (تجريبي)</span>
+            </button>
+          </form>
+
+          <!-- In-page Order Confirmation Panel -->
+          <div id="coConfirmationBox" class="hidden p-5 sm:p-6 rounded-2xl bg-leaf-50 border-2 border-leaf-500 space-y-4">
+            <div class="flex items-start justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-leaf-600 text-white flex items-center justify-center shrink-0">
+                  <i data-lucide="check" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-extrabold text-obsidian-900 text-base">تم تجهيز الطلب بنجاح</h4>
+                  <p class="text-xs text-slate-600">رقم الطلب المرجعي: <strong id="coOrderRef" class="font-latin text-obsidian-900"></strong></p>
+                </div>
+              </div>
+              <button id="coCopyRefBtn" type="button" class="text-xs font-bold bg-white border border-slate-300 hover:bg-slate-50 text-obsidian-800 px-3 py-1.5 rounded-lg transition">نسخ الرقم</button>
+            </div>
+            <p id="coConfirmationNote" class="text-xs sm:text-sm text-obsidian-800 leading-relaxed"></p>
+            <div class="flex flex-wrap items-center gap-2.5">
+              <a id="coSendWhatsappLink" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-obsidian-900 hover:bg-obsidian-800 text-gold-300 font-bold px-5 py-2.5 rounded-xl text-xs sm:text-sm transition">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                <span>إرسال تفاصيل الطلب على واتساب</span>
+              </a>
+              <button id="coNewOrderBtn" type="button" class="px-4 py-2.5 rounded-xl bg-white border border-slate-300 hover:bg-slate-100 text-xs sm:text-sm font-bold text-obsidian-800 transition">تعديل الطلب</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Order Summary Panel (5 cols) -->
+        <aside class="lg:col-span-5 bg-white rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-8 space-y-5 lg:sticky lg:top-24">
+          <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+            <h3 class="text-lg font-extrabold text-obsidian-900 flex items-center gap-2">
+              <i data-lucide="receipt" class="w-5 h-5 text-leaf-600"></i>
+              <span>ملخص الطلب</span>
+            </h3>
+            <span id="coSummaryBadge" class="text-xs font-bold bg-slate-100 text-obsidian-800 px-2.5 py-1 rounded-full">0 أصناف</span>
+          </div>
+
+          <div id="coItemsList" class="space-y-3 max-h-80 overflow-y-auto pl-1">
+            <!-- Populated dynamically by JS -->
+          </div>
+
+          <div class="space-y-2.5 pt-4 border-t border-slate-200 text-sm">
+            <div class="flex items-center justify-between text-slate-600">
+              <span>المجموع الفرعي</span>
+              <span class="font-bold text-obsidian-900"><span id="coSubtotal">0</span> ج.م</span>
+            </div>
+            <div class="flex items-center justify-between text-slate-600">
+              <span>رسوم التوصيل</span>
+              <span id="coDeliveryLabel" class="font-semibold text-leaf-700">0 ج.م (استلام من الفرع)</span>
+            </div>
+            <div class="flex items-center justify-between pt-3 border-t border-slate-200 text-base">
+              <span class="font-extrabold text-obsidian-900">الإجمالي المطلوب</span>
+              <span class="font-extrabold text-leaf-700 text-lg"><span id="coGrandTotal">0</span> جنيه مصري</span>
+            </div>
+          </div>
+
+          <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 text-[11px] text-slate-600 leading-relaxed flex items-start gap-2">
+            <i data-lucide="info" class="w-4 h-4 text-leaf-600 shrink-0 mt-0.5"></i>
+            <span>جميع الأسعار شاملة الضريبة إن وجدت ومسعّرة بالجنيه المصري فقط. يمكنك تعديل الكميات مباشرةً من هنا قبل إتمام الطلب.</span>
+          </div>
+        </aside>
       </div>
     </div>
   </section>
@@ -783,6 +1010,9 @@
         } else {
           cartSummaryBar.classList.add('hidden');
         }
+        if (typeof renderCheckoutSummary === 'function') {
+          renderCheckoutSummary();
+        }
       }
 
       function renderOnPageMenu() {
@@ -953,8 +1183,226 @@
         showToast('تم تجهيز الرسالة وفتح واتساب الرسمي');
       });
 
+      // Checkout Page Logic
+      const goToCheckoutBtn = document.getElementById('goToCheckoutBtn');
+      const coItemsList = document.getElementById('coItemsList');
+      const coSummaryBadge = document.getElementById('coSummaryBadge');
+      const coSubtotalEl = document.getElementById('coSubtotal');
+      const coDeliveryLabelEl = document.getElementById('coDeliveryLabel');
+      const coGrandTotalEl = document.getElementById('coGrandTotal');
+      const coAddressWrap = document.getElementById('coAddressWrap');
+      const coAddressInput = document.getElementById('coAddress');
+      const coSubmitBtnText = document.getElementById('coSubmitBtnText');
+      const coGatewayInfo = document.getElementById('coGatewayInfo');
+      const checkoutForm = document.getElementById('checkoutForm');
+      const coConfirmationBox = document.getElementById('coConfirmationBox');
+      const coOrderRef = document.getElementById('coOrderRef');
+      const coConfirmationNote = document.getElementById('coConfirmationNote');
+      const coSendWhatsappLink = document.getElementById('coSendWhatsappLink');
+      const coCopyRefBtn = document.getElementById('coCopyRefBtn');
+      const coNewOrderBtn = document.getElementById('coNewOrderBtn');
+
+      function getCartDetails() {
+        const rows = [];
+        let totalCount = 0;
+        let subtotal = 0;
+        Object.keys(cart).forEach(function (id) {
+          const qty = cart[id];
+          const item = MENU_ITEMS.find(function (x) { return x.id === id; });
+          if (item && qty > 0) {
+            const lineTotal = item.price * qty;
+            rows.push({ item: item, qty: qty, lineTotal: lineTotal });
+            totalCount += qty;
+            subtotal += lineTotal;
+          }
+        });
+        return { rows: rows, totalCount: totalCount, subtotal: subtotal };
+      }
+
+      function renderCheckoutSummary() {
+        const data = getCartDetails();
+        coSummaryBadge.textContent = data.totalCount + ' أصناف';
+        coSubtotalEl.textContent = data.subtotal;
+        coGrandTotalEl.textContent = data.subtotal;
+
+        const fulfillRadio = document.querySelector('input[name="fulfillment"]:checked');
+        const isDelivery = fulfillRadio && fulfillRadio.value === 'delivery';
+        coDeliveryLabelEl.textContent = isDelivery ? 'تُحدد وتُؤكد عبر خدمة العملاء' : '0 ج.م (استلام من الفرع)';
+
+        if (data.rows.length === 0) {
+          coItemsList.innerHTML = '<div class="text-center py-8 px-4 rounded-2xl bg-slate-50 border border-dashed border-slate-300 space-y-3">' +
+            '<p class="text-sm font-bold text-obsidian-900">سلة الطلبات فارغة حالياً</p>' +
+            '<p class="text-xs text-slate-500">أضف مشروباتك المفضلة من المنيو أولاً لإتمام الطلب.</p>' +
+            '<a href="#menu-section" class="inline-flex items-center gap-1.5 bg-obsidian-900 text-gold-300 text-xs font-bold px-4 py-2 rounded-xl hover:bg-obsidian-800 transition">تصفح المنيو الآن</a>' +
+          '</div>';
+          return;
+        }
+
+        coItemsList.innerHTML = data.rows.map(function (row) {
+          return '<div class="flex items-center justify-between gap-2 p-3 rounded-2xl bg-slate-50 border border-slate-200">' +
+            '<div class="min-w-0 flex-1">' +
+              '<p class="text-xs sm:text-sm font-bold text-obsidian-900 truncate">' + row.item.name + '</p>' +
+              '<p class="text-[11px] text-slate-500 mt-0.5">' + row.item.price + ' ج.م للوحدة</p>' +
+            '</div>' +
+            '<div class="flex items-center gap-1.5 shrink-0">' +
+              '<button type="button" data-co-dec="' + row.item.id + '" class="co-qty-btn w-7 h-7 rounded-lg bg-white border border-slate-300 hover:bg-slate-100 text-obsidian-900 font-bold text-sm leading-none">-</button>' +
+              '<span class="w-6 text-center text-xs font-extrabold text-obsidian-900">' + row.qty + '</span>' +
+              '<button type="button" data-co-inc="' + row.item.id + '" class="co-qty-btn w-7 h-7 rounded-lg bg-obsidian-900 text-gold-300 hover:bg-obsidian-800 font-bold text-sm leading-none">+</button>' +
+            '</div>' +
+            '<div class="text-left shrink-0 min-w-[60px]">' +
+              '<p class="text-xs font-extrabold text-leaf-700">' + row.lineTotal + ' ج.م</p>' +
+              '<button type="button" data-co-del="' + row.item.id + '" class="text-[10px] text-red-500 hover:underline font-semibold">حذف</button>' +
+            '</div>' +
+          '</div>';
+        }).join('');
+
+        coItemsList.querySelectorAll('[data-co-inc]').forEach(function (b) {
+          b.addEventListener('click', function () {
+            const id = b.dataset.coInc;
+            cart[id] = (cart[id] || 0) + 1;
+            updateCartBar();
+            renderOnPageMenu();
+          });
+        });
+        coItemsList.querySelectorAll('[data-co-dec]').forEach(function (b) {
+          b.addEventListener('click', function () {
+            const id = b.dataset.coDec;
+            if ((cart[id] || 0) <= 1) {
+              delete cart[id];
+            } else {
+              cart[id] -= 1;
+            }
+            updateCartBar();
+            renderOnPageMenu();
+          });
+        });
+        coItemsList.querySelectorAll('[data-co-del]').forEach(function (b) {
+          b.addEventListener('click', function () {
+            delete cart[b.dataset.coDel];
+            updateCartBar();
+            renderOnPageMenu();
+          });
+        });
+      }
+
+      if (goToCheckoutBtn) {
+        goToCheckoutBtn.addEventListener('click', function () {
+          renderCheckoutSummary();
+          document.getElementById('checkout-section').scrollIntoView({ behavior: 'smooth' });
+        });
+      }
+
+      document.querySelectorAll('input[name="fulfillment"]').forEach(function (radio) {
+        radio.addEventListener('change', function () {
+          document.querySelectorAll('.co-fulfill-card').forEach(function (card) {
+            card.classList.remove('border-leaf-500', 'bg-leaf-50/60');
+            card.classList.add('border-slate-200', 'bg-slate-50');
+          });
+          const activeCard = radio.closest('.co-fulfill-card');
+          if (activeCard) {
+            activeCard.classList.add('border-leaf-500', 'bg-leaf-50/60');
+            activeCard.classList.remove('border-slate-200', 'bg-slate-50');
+          }
+          if (radio.value === 'delivery') {
+            coAddressWrap.classList.remove('hidden');
+            coAddressInput.required = true;
+          } else {
+            coAddressWrap.classList.add('hidden');
+            coAddressInput.required = false;
+          }
+          renderCheckoutSummary();
+        });
+      });
+
+      document.querySelectorAll('input[name="paymentMethod"]').forEach(function (radio) {
+        radio.addEventListener('change', function () {
+          document.querySelectorAll('.co-pay-card').forEach(function (card) {
+            card.classList.remove('border-leaf-500', 'bg-leaf-50/50');
+            card.classList.add('border-slate-200', 'bg-slate-50');
+          });
+          const activeCard = radio.closest('.co-pay-card');
+          if (activeCard) {
+            activeCard.classList.add('border-leaf-500', 'bg-leaf-50/50');
+            activeCard.classList.remove('border-slate-200', 'bg-slate-50');
+          }
+          if (radio.value === 'cod') {
+            coGatewayInfo.classList.add('hidden');
+            coSubmitBtnText.textContent = 'تأكيد الطلب (الدفع عند الاستلام)';
+          } else {
+            coGatewayInfo.classList.remove('hidden');
+            coSubmitBtnText.textContent = 'متابعة إلى الدفع الإلكتروني (تجريبي)';
+          }
+        });
+      });
+
+      checkoutForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const data = getCartDetails();
+        if (data.rows.length === 0) {
+          showToast('سلة الطلبات فارغة — أضف صنفاً واحداً على الأقل من المنيو');
+          document.getElementById('menu-section').scrollIntoView({ behavior: 'smooth' });
+          return;
+        }
+        const name = document.getElementById('coName').value.trim();
+        const phone = document.getElementById('coPhone').value.trim();
+        const email = document.getElementById('coEmail').value.trim();
+        const fulfillment = document.querySelector('input[name="fulfillment"]:checked').value;
+        const address = coAddressInput.value.trim();
+        const notes = document.getElementById('coNotes').value.trim();
+        const payMethod = document.querySelector('input[name="paymentMethod"]:checked').value;
+        const payLabels = {
+          card: 'بطاقة بنكية (Visa / Mastercard / Meeza — قيد التفعيل عبر Kashier/Geidea)',
+          wallet: 'محفظة إلكترونية (قيد التفعيل عبر Kashier/Geidea)',
+          cod: 'الدفع عند الاستلام (نقداً)'
+        };
+        const ref = 'FR-' + Math.floor(100000 + Math.random() * 900000);
+        const itemLines = data.rows.map(function (r) {
+          return '- ' + r.item.name + ' × ' + r.qty + ' = ' + r.lineTotal + ' ج.م';
+        }).join('\n');
+        const waText = 'طلب جديد من موقع FRESHLY\n' +
+          'رقم الطلب: ' + ref + '\n' +
+          'الاسم: ' + name + '\n' +
+          'الهاتف: ' + phone + (email ? '\nالبريد: ' + email : '') + '\n' +
+          'الاستلام: ' + (fulfillment === 'delivery' ? 'توصيل — ' + address : 'استلام من الفرع') + '\n' +
+          'وسيلة الدفع: ' + payLabels[payMethod] + '\n' +
+          (notes ? 'ملاحظات: ' + notes + '\n' : '') +
+          'الأصناف:\n' + itemLines + '\n' +
+          'الإجمالي: ' + data.subtotal + ' جنيه مصري';
+
+        coOrderRef.textContent = ref;
+        coConfirmationNote.textContent = payMethod === 'cod'
+          ? 'تم تجهيز طلبك بقيمة ' + data.subtotal + ' جنيه مصري للدفع نقداً عند الاستلام. اضغط الزر أدناه لإرساله فوراً عبر واتساب الرسمي لتأكيد التحضير.'
+          : 'طلبك جاهز بقيمة ' + data.subtotal + ' جنيه مصري. بوابة الدفع الإلكتروني (Kashier / Geidea) قيد الاعتماد حالياً ولم يتم خصم أي مبلغ. يمكنك إرسال الطلب عبر واتساب لإتمامه يدوياً الآن.';
+        coSendWhatsappLink.setAttribute('href', 'https://wa.me/201119843222?text=' + encodeURIComponent(waText));
+        coConfirmationBox.classList.remove('hidden');
+        coConfirmationBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        showToast('تم تجهيز الطلب المرجعي: ' + ref);
+      });
+
+      coCopyRefBtn.addEventListener('click', function () {
+        const refText = coOrderRef.textContent;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(refText).then(function () {
+            showToast('تم نسخ رقم الطلب: ' + refText);
+          }).catch(function () {});
+        } else {
+          const ta = document.createElement('textarea');
+          ta.value = refText;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          showToast('تم نسخ رقم الطلب: ' + refText);
+        }
+      });
+
+      coNewOrderBtn.addEventListener('click', function () {
+        coConfirmationBox.classList.add('hidden');
+      });
+
       renderPolicy('privacy');
       renderOnPageMenu();
+      renderCheckoutSummary();
       if (window.lucide) {
         window.lucide.createIcons();
       }
